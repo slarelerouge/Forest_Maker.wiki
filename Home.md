@@ -14,3 +14,7 @@ Forest maker is a GPL licensed Houdini tool in development aiming to make tree d
 ## Node description
 
 tbd
+
+## How TO
+
+tdb
