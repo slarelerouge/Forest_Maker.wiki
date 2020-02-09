@@ -10,3 +10,7 @@ Forest maker is a GPL licensed Houdini tool in development aiming to make tree d
 * The main input is a terrain (heightfield) which contains a specified list of masks (wetness, richness, sun exposure, etc)
 * Plants are configured using through their own preferences (Wetness, richness, sun exposure, etc)
 * The are distributed along a simulation that is split into steps: at each step, plants grow, scatter seeds, and may die.
+
+## Node description
+
+tbd
