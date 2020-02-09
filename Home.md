@@ -1,5 +1,5 @@
 # Welcome to the Forest_Maker wiki!
-
+![](https://zupimages.net/up/20/06/4d5z.png)
 
 ## About Forest_Maker
 
